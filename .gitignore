@@ -1,17 +1,53 @@
-# See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
+# =============================================================================
+# Root2Route Frontend — .gitignore
+# =============================================================================
 
-# Compiled output
-/dist
-/tmp
-/out-tsc
-/bazel-out
+# ── Compiled Output & Build Artifacts ──
+/dist/
+/tmp/
+/out-tsc/
+/bazel-out/
+*.tsbuildinfo
 
-# Node
-/node_modules
-npm-debug.log
-yarn-error.log
+# ── Angular CLI & Framework Cache ──
+/.angular/cache/
+/.angular/
+.sass-cache/
 
-# IDEs and editors
+# ── Dependencies ──
+/node_modules/
+.pnp
+.pnp.js
+
+# ── Logs & Debugging ──
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+/libpeerconnection.log
+testem.log
+
+# ── Unit Testing & Code Coverage ──
+/coverage/
+.nyc_output/
+*.lcov
+__screenshots__/
+
+# ── Environment & Secrets ──
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.cert
+*.pfx
+*.pkcs12
+
+# ── Cloud & Deployment ──
+.vercel/
+
+# ── IDEs, Editors & Workspaces ──
 .idea/
 .project
 .classpath
@@ -19,27 +55,26 @@ yarn-error.log
 *.launch
 .settings/
 *.sublime-workspace
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
 
-# Visual Studio Code
+# Visual Studio Code (preserve team workspace configuration)
 .vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
 !.vscode/extensions.json
-.history/*
+.history/
 
-# Miscellaneous
-/.angular/cache
-.sass-cache/
-/connect.lock
-/coverage
-/libpeerconnection.log
-testem.log
-/typings
-__screenshots__/
-
-# System files
+# ── OS Generated Files ──
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
-.vercel
-.env*
+Desktop.ini
+$RECYCLE.BIN/
